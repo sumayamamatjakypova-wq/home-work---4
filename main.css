@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css?family=Geist:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic");
+
+* { padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    font-family: "Geist", sans-serif;
+} 
+
+body {
+    background-color: #f7f7f7; 
+}
+
+.container { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 50px 20px; 
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px;
+} 
+
+.user-card { 
+    border: 1px solid #252525; 
+    border-radius: 12px; 
+    padding: 24px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 12px; 
+    background-color: #fff; 
+} 
+
+.user-header { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+} 
+
+.user-avatar { 
+    width: 62px; 
+    height: 62px; 
+    object-fit: cover; 
+    border-radius: 50%; 
+    border: 0.5px solid #252525; 
+} 
+
+.user-name { 
+    font-size: 22px; 
+    font-weight: 700; 
+}
+
+.user-info { 
+    font-size: 16px; 
+    color: #252525; 
+} 
+
+.user-label { 
+    font-weight: 700; 
+} 
+
+.user-skills { 
+    display: flex; 
+    flex-wrap: wrap; 
+    align-items: center; 
+    gap: 8px; 
+} 
+
+.user-skills-label { 
+    font-weight: 700; 
+} 
+
+.skill-badge { 
+    border: 1px solid #252525; 
+    font-size: 12px; 
+    padding: 4px 10px; 
+    border-radius: 100px; 
+} 
+
+.user-status { 
+    font-weight: 600; 
+} 
+
+.status-active { 
+    color: green; 
+} 
+.status-inactive { 
+    color: crimson; 
+}
