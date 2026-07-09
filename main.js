@@ -42,6 +42,50 @@ const users = `[
         "direction": "Mobile Developer",
         "skills": ["Flutter", "Dart", "Firebase"],
         "is_worked": true
+    },
+    {
+        "id": 90,
+        "avatar": "https://randomuser.me/api/portraits/women/68.jpg",
+        "first_name": "Aigerim",
+        "last_name": "Muratova",
+        "birth_day": "2007-02-14",
+        "money": 22000,
+        "direction": "QA Engineer",
+        "skills": ["Manual Testing", "Postman", "Jira"],
+        "is_worked": false
+    },
+    {
+        "id": 91,
+        "avatar": "https://randomuser.me/api/portraits/men/41.jpg",
+        "first_name": "Nursultan",
+        "last_name": "Bekov",
+        "birth_day": "2003-09-30",
+        "money": 28000,
+        "direction": "DevOps Engineer",
+        "skills": ["Docker", "Linux", "CI/CD"],
+        "is_worked": true
+    },
+    {
+        "id": 92,
+        "avatar": "https://randomuser.me/api/portraits/women/21.jpg",
+        "first_name": "Madina",
+        "last_name": "Ermekova",
+        "birth_day": "2005-05-12",
+        "money": 24000,
+        "direction": "Project Manager",
+        "skills": ["Scrum", "Trello", "Communication"],
+        "is_worked": false
+    },
+    {
+        "id": 93,
+        "avatar": "https://randomuser.me/api/portraits/men/63.jpg",
+        "first_name": "Islam",
+        "last_name": "Turgunov",
+        "birth_day": "2002-12-01",
+        "money": 27000,
+        "direction": "Data Analyst",
+        "skills": ["Excel", "SQL", "Power BI"],
+        "is_worked": true
     }
 ]`;
 
@@ -61,9 +105,9 @@ const getAge = (birthDay) => {
 
     return age;
 };
-
 const renderUsers = (users = []) => {
     const container = document.querySelector(".container");
+    container.innerHTML = "";
 
     users.forEach((user) => {
         const {
@@ -116,4 +160,4 @@ const renderUsers = (users = []) => {
     });
 };
 
-renderUsers(JSON.parse(users));
+renderUsers(JSON.parse(users))
